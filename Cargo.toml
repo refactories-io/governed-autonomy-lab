@@ -1,0 +1,18 @@
+[package]
+name = "governed-autonomy-lab"
+version = "0.1.0"
+edition = "2021"
+description = "A reproducible synthetic laboratory for bounded authority, checkpoints and tamper-evident audit."
+publish = false
+
+[lib]
+name = "governed_autonomy_lab"
+path = "src/lib.rs"
+
+[[bin]]
+name = "governed-autonomy-lab"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+strip = true
